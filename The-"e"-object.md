@@ -73,7 +73,7 @@ The [Discord.io raw event](https://github.com/izy521/discord.io/wiki/2.-Events)
 May be an empty object if this command didn't originate from a message (e.g., called by `e.command()`)
 
 ## db
-The [Database Access] object
+The [[Database Access]] object
 
 ## activator
 The bot's 'name' on the current channel
